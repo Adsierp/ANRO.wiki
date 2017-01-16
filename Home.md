@@ -1,1 +1,1 @@
-Repozytorium zawiera pliki używane na laboratorium ANro
+Repozytorium zawiera pliki używane na laboratorium ANRO
